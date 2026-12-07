@@ -1,0 +1,5 @@
+bin/
+__pycache__/
+*.pyc
+# local-only reference screenshot
+2026-12-07*.png
